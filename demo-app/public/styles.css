@@ -1,0 +1,38 @@
+:root {
+  --ink: #0b1324;
+  --muted: #4a5565;
+  --line: #e1e6ef;
+  --accent: #1f4bff;
+  --bad: #b42318;
+  --good: #067647;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  color: var(--ink);
+}
+body { margin: 0; background: #f6f8fb; }
+.topbar { display: flex; justify-content: space-between; align-items: center; padding: 14px 24px; background: #fff; border-bottom: 1px solid var(--line); }
+.brand { font-weight: 700; color: var(--ink); text-decoration: none; font-size: 18px; }
+nav { display: flex; gap: 18px; align-items: center; }
+nav a { color: var(--muted); text-decoration: none; }
+.badge { background: var(--accent); color: #fff; border-radius: 999px; padding: 1px 8px; font-size: 12px; }
+main { max-width: 960px; margin: 32px auto; padding: 0 20px; }
+h1 { font-size: 28px; margin: 0 0 20px; }
+.card { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 20px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 16px; }
+form { display: grid; gap: 14px; max-width: 380px; }
+label { display: grid; gap: 6px; font-weight: 600; font-size: 14px; }
+input { font: inherit; padding: 10px 12px; border: 1px solid #b8c0cc; border-radius: 8px; }
+button, a.button { font: inherit; cursor: pointer; border: 0; border-radius: 8px; padding: 10px 16px; background: var(--accent); color: #fff; font-weight: 600; }
+a.button { display: inline-block; text-decoration: none; }
+button:disabled { background: #98a2b3; cursor: not-allowed; }
+button.link { background: none; color: var(--muted); padding: 0; font-weight: 400; }
+button.secondary { background: #fff; color: var(--ink); border: 1px solid #b8c0cc; }
+.price { font-weight: 700; font-size: 18px; }
+.muted { color: var(--muted); font-size: 14px; }
+.error { color: var(--bad); font-weight: 600; }
+.success { color: var(--good); font-weight: 600; }
+table { width: 100%; border-collapse: collapse; }
+th, td { text-align: left; padding: 10px 8px; border-bottom: 1px solid var(--line); }
+.totals { display: grid; gap: 6px; justify-items: end; margin-top: 16px; }
+.row { display: flex; gap: 10px; align-items: end; flex-wrap: wrap; }
+#toast { position: fixed; bottom: 20px; right: 20px; }
+#toast:not(:empty) { background: var(--ink); color: #fff; padding: 10px 14px; border-radius: 8px; }

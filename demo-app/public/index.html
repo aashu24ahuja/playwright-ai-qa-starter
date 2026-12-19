@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>QA Shop</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#/products">QA Shop</a>
+      <nav aria-label="Main">
+        <a href="#/products">Products</a>
+        <a href="#/cart">Cart <span class="badge" data-testid="cart-count" aria-label="items in cart">0</span></a>
+        <button type="button" id="logout" class="link" hidden>Sign out</button>
+      </nav>
+    </header>
+    <main id="app" tabindex="-1"></main>
+    <div id="toast" role="status" aria-live="polite"></div>
+    <script src="/app.js" type="module"></script>
+  </body>
+</html>
